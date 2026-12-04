@@ -1,0 +1,6 @@
+.env
+woosync.db
+*.pyc
+__pycache__/
+.pytest_cache/
+.venv/

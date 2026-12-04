@@ -1,0 +1,6 @@
+sku,name,description,meta_description,price,category,brand,tags,attributes,stock_quantity,status
+WSH-001,Wireless Noise-Cancelling Headphones,Premium over-ear headphones with active noise cancellation and long battery life.,,149.99,Electronics,AudioMax,"wireless, headphones, travel","{""color"":""Black"",""battery_life"":""40 hours""}",24,Draft
+WSH-002,Stainless Steel Insulated Bottle,Double-wall insulated bottle for hot and cold drinks.,,29.50,Drinkware,EverChill,"bottle, reusable, eco","{""capacity"":""750 ml"",""material"":""Stainless steel""}",75,Needs Review
+WSH-003,Cotton Oversized Hoodie,Comfortable heavyweight cotton hoodie with a relaxed unisex fit.,,54.00,Apparel,NovaWear,"hoodie, cotton, casual","{""material"":""100% cotton"",""fit"":""Oversized""}",40,Ready to Publish
+WSH-004,Ergonomic Wireless Mouse,,,"39.95",Office,DeskPro,"mouse, ergonomic, wireless","{""connectivity"":""Bluetooth"",""color"":""Gray""}",18,Draft
+WSH-005,Plant-Based Ceramic Mug,,,16.75,,,,"{}",0,Draft
