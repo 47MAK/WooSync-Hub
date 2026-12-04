@@ -35,7 +35,6 @@ Small e-commerce teams often manage product details across spreadsheets and chan
 - SQLite
 - Pandas
 - Ollama and Phi-3
-- Official WooCommerce REST API client
 - python-dotenv
 - pytest
 
