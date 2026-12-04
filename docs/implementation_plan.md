@@ -64,4 +64,4 @@ pytest validates required fields, price and stock rules, duplicate SKUs, status 
 - CSV mapping templates
 - Authentication and role-based approvals
 - Audit history and rollback
-- AI evaluation and prompt configuration
+- AI agents that contribute product enrichment
